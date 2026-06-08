@@ -1,0 +1,20 @@
+Copyright (c) 2026 Nico Toneff. All Rights Reserved.
+
+This repository is published publicly for viewing and reference only.
+
+No permission is granted to any person to use, copy, modify, merge, publish,
+distribute, sublicense, sell, or create derivative works of this software or any
+portion of it, in source or compiled form, without the prior written permission
+of the copyright holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+--------------------------------------------------------------------------------
+The "All Rights Reserved" terms above apply to the original watch-face source
+authored for this project (XML, scripts, docs). Bundled third-party components
+(fonts, icons) remain under their own licenses — see NOTICE.md.

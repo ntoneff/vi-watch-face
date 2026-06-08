@@ -1,0 +1,22 @@
+# Build artifacts
+build/
+.gradle/
+
+# Machine-specific / local
+local.properties
+.DS_Store
+.claude/
+
+# Android signing — NEVER commit (keystore is irreplaceable; see docs/publishing.md)
+*.jks
+*.keystore
+keystore.properties
+
+# Built packages
+*.apk
+*.aab
+
+# Downloaded dev tooling — re-fetch with scripts/fetch-tools.sh
+tools/*.jar
+tools/wff-xsd.zip
+tools/wff-xsd/
